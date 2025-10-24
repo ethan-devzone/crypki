@@ -54,7 +54,7 @@ jobs:
           output-file: "${{ github.event.repository.name }}-sbom.spdx.json"
 
       - name: Scan SBOM
-        uses: anchore/scan-action@abae793926ec39a78ab18002bc7fc45bbbd94342
+        uses: anchore/scan-action@568b89d27fc18c60e56937bff480c91c772cd993
         with:
           sbom: "${{ github.event.repository.name }}-sbom.spdx.json"
 
